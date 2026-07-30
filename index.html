@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>B1 Motors — Seminovos em Ferraz de Vasconcelos, SP</title>
+<meta name="description" content="Estoque completo da B1 Motors: 51 carros e motos seminovos, do popular ao premium. Av Santos Dumont 793, Ferraz de Vasconcelos. Fale direto no WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="B1 Motors — Seminovos em Ferraz de Vasconcelos">
+<meta property="og:description" content="51 carros e motos no showroom. Do Celta ao M3. Veja o estoque completo com preço e quilometragem.">
+<meta property="og:image" content="fotos/ford-mustang-gt-v8-2024/01.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,800;1,800&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0A0A0C; --surf:#141418; --surf2:#1C1C21;
+  --ink:#F5F5F7; --mute:#9A9AA2; --line:rgba(255,255,255,.10);
+  --red:#E01B1B; --amber:#E8A33D;
+  --disp:'Archivo',system-ui,sans-serif; --body:'Karla',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+@media(max-width:640px){.wrap{width:min(1240px,100% - 28px)}}
+
+/* ---------- topo ---------- */
+.top{position:sticky;top:0;z-index:60;background:rgba(10,10,12,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;gap:20px;padding:14px 0}
+.top img{width:132px}
+.top-addr{font-size:13.5px;color:var(--mute);margin-left:auto}
+.top-addr b{color:var(--ink);font-weight:600}
+.zap{background:var(--red);color:#fff;font-family:var(--disp);font-weight:700;font-size:14px;letter-spacing:.02em;
+  padding:11px 18px;border-radius:8px;text-decoration:none;white-space:nowrap;transition:background .18s ease}
+.zap:hover{background:#f22c2c}
+@media(max-width:760px){.top-addr{display:none}.top img{width:108px}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:74vh;min-height:74svh;display:flex;align-items:flex-end;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 58%}
+.hero-bg::after{content:'';position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(10,10,12,.97) 6%,rgba(10,10,12,.55) 42%,rgba(10,10,12,.25) 100%)}
+.hero-in{position:relative;padding:0 0 52px;width:100%}
+.hero h1{font-family:var(--disp);font-weight:800;font-style:italic;text-transform:uppercase;
+  font-size:clamp(38px,7.4vw,86px);line-height:.94;letter-spacing:-.022em;max-width:15ch}
+.hero h1 em{font-style:italic;color:var(--red)}
+.hero p{margin-top:20px;font-size:clamp(15.5px,1.7vw,19px);color:#D6D6DC;max-width:52ch}
+.hero-num{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px 26px;font-family:var(--disp);font-weight:700;
+  font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.hero-num b{color:var(--amber);font-variant-numeric:tabular-nums}
+
+/* ---------- filtros ---------- */
+.bar{position:sticky;top:63px;z-index:50;background:var(--bg);border-bottom:1px solid var(--line);padding:16px 0 15px}
+.bar-in{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.segs{display:flex;gap:7px;flex-wrap:wrap}
+.seg{font-family:var(--disp);font-weight:700;font-size:13.5px;letter-spacing:.03em;text-transform:uppercase;
+  background:transparent;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:8px 15px;
+  cursor:pointer;transition:color .16s ease,border-color .16s ease,background .16s ease}
+.seg:hover{color:var(--ink);border-color:rgba(255,255,255,.26)}
+.seg[aria-pressed="true"]{background:var(--ink);color:#0A0A0C;border-color:var(--ink)}
+.seg span{font-variant-numeric:tabular-nums;opacity:.55;margin-left:6px}
+.tools{margin-left:auto;display:flex;gap:10px;align-items:center}
+.busca{background:var(--surf);border:1px solid var(--line);border-radius:8px;color:var(--ink);
+  font-family:var(--body);font-size:14.5px;padding:9px 13px;width:200px}
+.busca::placeholder{color:#70707a}
+.ordem{background:var(--surf);border:1px solid var(--line);border-radius:8px;color:var(--ink);
+  font-family:var(--body);font-size:14.5px;padding:9px 11px;cursor:pointer}
+@media(max-width:900px){.tools{margin-left:0;width:100%}.busca{flex:1;width:auto}}
+@media(max-width:760px){.bar{top:57px}}
+
+/* ---------- grade ---------- */
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:22px;padding:34px 0 64px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  cursor:pointer;text-align:left;font:inherit;color:inherit;display:flex;flex-direction:column;
+  transition:border-color .18s ease,background .18s ease}
+.card:hover{border-color:rgba(255,255,255,.3);background:var(--surf2)}
+.shot{position:relative;aspect-ratio:4/3;background:#08080a;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover;transition:opacity .3s ease}
+.shot .alt{position:absolute;inset:0;opacity:0}
+.card:hover .shot .alt{opacity:1}
+.tag{position:absolute;left:11px;top:11px;font-family:var(--disp);font-weight:700;font-size:13px;
+  letter-spacing:.09em;text-transform:uppercase;background:rgba(10,10,12,.82);color:var(--amber);
+  padding:5px 9px;border-radius:4px}
+.fotos{position:absolute;right:11px;bottom:11px;font-family:var(--disp);font-weight:700;font-size:13px;
+  letter-spacing:.05em;background:rgba(10,10,12,.82);color:#D6D6DC;padding:5px 9px;border-radius:4px}
+.info{padding:16px 17px 18px;display:flex;flex-direction:column;gap:9px;flex:1}
+.nome{font-family:var(--disp);font-weight:700;font-size:17px;line-height:1.22;letter-spacing:-.01em}
+.meta{font-size:13.5px;color:var(--mute);font-variant-numeric:tabular-nums}
+.preco{margin-top:auto;font-family:var(--disp);font-weight:800;font-style:italic;font-size:25px;
+  letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.card.big{grid-column:span 2}
+.card.big .shot{aspect-ratio:16/9}
+.card.big .nome{font-size:22px}
+.card.big .preco{font-size:32px}
+@media(max-width:620px){.card.big{grid-column:span 1}.card.big .shot{aspect-ratio:4/3}
+  .card.big .nome{font-size:17px}.card.big .preco{font-size:25px}}
+.vazio{padding:70px 0;text-align:center;color:var(--mute);font-size:16px}
+
+/* ---------- detalhe ---------- */
+.tela{position:fixed;inset:0;z-index:100;background:rgba(6,6,8,.93);display:none;
+  overflow-y:auto;padding:26px 0;backdrop-filter:blur(6px)}
+.tela.on{display:block}
+.painel{background:var(--surf);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  width:min(1000px,100% - 32px);margin-inline:auto}
+.fechar{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;padding:11px 13px 0}
+.fechar button{background:rgba(10,10,12,.8);border:1px solid var(--line);color:var(--ink);
+  width:38px;height:38px;border-radius:8px;cursor:pointer;font-size:19px;line-height:1}
+.galeria{display:grid;grid-template-columns:repeat(2,1fr);gap:3px;margin-top:-49px}
+.galeria img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#08080a}
+.galeria img:first-child:nth-last-child(1){grid-column:span 2}
+@media(max-width:620px){.galeria{grid-template-columns:1fr}}
+.corpo{padding:26px 26px 30px}
+.corpo h2{font-family:var(--disp);font-weight:800;font-style:italic;text-transform:uppercase;
+  font-size:clamp(24px,3.6vw,36px);line-height:1.04;letter-spacing:-.02em}
+.corpo .val{font-family:var(--disp);font-weight:800;font-style:italic;font-size:clamp(28px,4.4vw,42px);
+  color:var(--amber);margin-top:12px;font-variant-numeric:tabular-nums}
+.ficha{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:1px;
+  background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:24px 0}
+.ficha div{background:var(--surf);padding:14px 15px}
+.ficha dt{font-family:var(--disp);font-weight:700;font-size:13px;letter-spacing:.09em;
+  text-transform:uppercase;color:var(--mute)}
+.ficha dd{font-size:16.5px;margin-top:4px;font-variant-numeric:tabular-nums}
+.acoes{display:flex;flex-wrap:wrap;gap:11px}
+.acoes a{text-decoration:none;font-family:var(--disp);font-weight:700;font-size:15px;letter-spacing:.02em;
+  padding:14px 22px;border-radius:9px;transition:background .18s ease,border-color .18s ease}
+.acoes .p{background:var(--red);color:#fff}
+.acoes .p:hover{background:#f22c2c}
+.acoes .s{border:1px solid var(--line);color:var(--ink)}
+.acoes .s:hover{border-color:rgba(255,255,255,.32)}
+.aviso{margin-top:18px;font-size:13.5px;color:var(--mute);line-height:1.55}
+
+/* ---------- loja ---------- */
+.loja{border-top:1px solid var(--line);padding:70px 0}
+.loja-in{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+@media(max-width:860px){.loja-in{grid-template-columns:1fr;gap:32px}}
+.loja h2{font-family:var(--disp);font-weight:800;font-style:italic;text-transform:uppercase;
+  font-size:clamp(28px,4.4vw,46px);line-height:1;letter-spacing:-.02em}
+.loja p{margin-top:18px;font-size:16.5px;color:#C9C9D1;max-width:46ch}
+.loja .end{margin-top:24px;font-size:16.5px;line-height:1.75}
+.loja .end b{font-family:var(--disp);font-weight:700}
+.loja .acoes{margin-top:26px}
+.loja img{width:100%;border-radius:12px;border:1px solid var(--line)}
+
+.pe{border-top:1px solid var(--line);padding:30px 0 40px;display:flex;flex-wrap:wrap;gap:16px;
+  align-items:center;justify-content:space-between;font-size:13.5px;color:var(--mute)}
+.pe img{width:104px;opacity:.8}
+.demo{background:var(--amber);color:#0A0A0C;font-family:var(--disp);font-weight:700;font-size:13px;
+  letter-spacing:.04em;text-transform:uppercase;text-align:center;padding:9px 14px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="demo">Demonstração criada pela Phosphoros Studio · dados e fotos do Instagram @b1motors_</div>
+
+<header class="top">
+  <div class="wrap top-in">
+    <img src="logo.webp" alt="B1 Motors">
+    <div class="top-addr">Av Santos Dumont, 793 · <b>Ferraz de Vasconcelos, SP</b></div>
+    <a class="zap" id="zapTopo" href="#">Chamar no WhatsApp</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-bg"><img src="fotos/ford-mustang-gt-v8-2024/01.webp" alt="Ford Mustang GT no showroom da B1 Motors" fetchpriority="high"></div>
+  <div class="wrap hero-in">
+    <h1>Do Celta ao <em>M3</em>, tudo no mesmo showroom</h1>
+    <p>A B1 Motors trabalha com carro popular, seminovo premium e moto. Todo o estoque está aqui, com preço e quilometragem na tela, do jeito que você precisa pra decidir antes de sair de casa.</p>
+    <div class="hero-num">
+      <span><b id="qtd">51</b> veículos no pátio</span>
+      <span>de <b>R$&nbsp;32.900</b> a <b>R$&nbsp;599.900</b></span>
+      <span>13 marcas</span>
+    </div>
+  </div>
+</section>
+
+<nav class="bar" aria-label="Filtrar estoque">
+  <div class="wrap bar-in">
+    <div class="segs" id="segs"></div>
+    <div class="tools">
+      <input class="busca" id="busca" type="search" placeholder="Buscar modelo ou marca" aria-label="Buscar modelo ou marca">
+      <select class="ordem" id="ordem" aria-label="Ordenar">
+        <option value="rec">Mais recentes no feed</option>
+        <option value="asc">Menor preço</option>
+        <option value="desc">Maior preço</option>
+        <option value="km">Menor quilometragem</option>
+      </select>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap"><div class="grade" id="grade"></div><div class="vazio" id="vazio" hidden>Nenhum veículo com esse filtro. Tente outra busca.</div></main>
+
+<section class="loja">
+  <div class="wrap loja-in">
+    <div>
+      <h2>O showroom fica em Ferraz</h2>
+      <p>Todo carro do site foi fotografado no mesmo ponto da loja, com a mesma luz. O que você vê na tela é o que está no pátio. Venha ver de perto ou chame no WhatsApp que a gente manda mais fotos e vídeo.</p>
+      <div class="end"><b>Av Santos Dumont, 793</b><br>Ferraz de Vasconcelos — SP<br>(11) 95328-7735</div>
+      <div class="acoes">
+        <a class="p" id="zapLoja" href="#">Falar no WhatsApp</a>
+        <a class="s" href="https://www.google.com/maps/search/?api=1&amp;query=Av+Santos+Dumont+793+Ferraz+de+Vasconcelos+SP" target="_blank" rel="noopener">Como chegar</a>
+      </div>
+    </div>
+    <img src="fotos/chevrolet-tracker-premier-turbo-2022/01.webp" alt="Interior do showroom da B1 Motors">
+  </div>
+</section>
+
+<footer class="wrap pe">
+  <img src="logo.webp" alt="B1 Motors">
+  <div>Av Santos Dumont, 793 · Ferraz de Vasconcelos, SP · @b1motors_</div>
+  <div>Demonstração · Phosphoros Studio</div>
+</footer>
+
+<div class="tela" id="tela" role="dialog" aria-modal="true" aria-labelledby="tTit">
+  <div class="painel">
+    <div class="fechar"><button id="btnFechar" aria-label="Fechar">✕</button></div>
+    <div class="galeria" id="tGal"></div>
+    <div class="corpo">
+      <h2 id="tTit"></h2>
+      <div class="val" id="tVal"></div>
+      <dl class="ficha" id="tFicha"></dl>
+      <div class="acoes">
+        <a class="p" id="tZap" href="#" target="_blank" rel="noopener">Tenho interesse neste veículo</a>
+        <a class="s" id="tMaps" href="https://www.google.com/maps/search/?api=1&amp;query=Av+Santos+Dumont+793+Ferraz+de+Vasconcelos+SP" target="_blank" rel="noopener">Ver a loja no mapa</a>
+      </div>
+      <p class="aviso" id="tAviso"></p>
+    </div>
+  </div>
+</div>
+
+<script>
+const DADOS = [{"s": "chevrolet-onix-lt-2015", "m": "Chevrolet Onix LT 1.0 Flex", "ma": "Chevrolet", "a": "2015", "km": 148000, "p": 46000.0, "c": "manual", "seg": "popular", "t": "carro", "n": 4}, {"s": "chevrolet-tracker-ltz-2015", "m": "Chevrolet Tracker LTZ 1.8", "ma": "Chevrolet", "a": "2015", "km": 165000, "p": 57900.0, "c": "automático", "seg": "popular", "t": "carro", "n": 4}, {"s": "hyundai-hb20-1.6-2017", "m": "Hyundai HB20 Hatch 1.6", "ma": "Hyundai", "a": "2017", "km": 95000, "p": 62900.0, "c": "automático", "seg": "popular", "t": "carro", "n": 4}, {"s": "vw-fox-g2-1.6", "m": "Volkswagen Fox G2 1.6 Flex", "ma": "Volkswagen", "a": "", "km": 176000, "p": 38000.0, "c": "manual", "seg": "popular", "t": "carro", "n": 4}, {"s": "ford-fiesta-1.0-2014", "m": "Ford Fiesta 1.0 Flex", "ma": "Ford", "a": "2014", "km": 173000, "p": 36500.0, "c": "manual", "seg": "popular", "t": "carro", "n": 4}, {"s": "honda-hrv-ex-2017", "m": "Honda HR-V EX 1.8 CVT", "ma": "Honda", "a": "2017", "km": 97000, "p": 89900.0, "c": "automático", "seg": "intermediário", "t": "carro", "n": 4}, {"s": "toyota-corolla-xei-2.0-2018", "m": "Toyota Corolla XEi 2.0", "ma": "Toyota", "a": "2018", "km": 106000, "p": 105500.0, "c": "automático", "seg": "intermediário", "t": "carro", "n": 4}, {"s": "toyota-corolla-xei-1.8-2005", "m": "Toyota Corolla XEi 1.8", "ma": "Toyota", "a": "2005", "km": null, "p": 39900.0, "c": "automático", "seg": "popular", "t": "carro", "n": 4}, {"s": "mercedes-gla200-enduro", "m": "Mercedes-Benz GLA 200 Enduro 1.6 Turbo", "ma": "Mercedes-Benz", "a": "", "km": null, "p": 105900.0, "c": "automático", "seg": "premium", "t": "carro", "n": 4}, {"s": "honda-hrv-ex-hs-2025", "m": "Honda HR-V EX HS 1.5", "ma": "Honda", "a": "2024/2025", "km": 60000, "p": 144900.0, "c": "automático", "seg": "premium", "t": "carro", "n": 4}, {"s": "vw-golf-highline-2014-a", "m": "Volkswagen Golf Highline TSI", "ma": "Volkswagen", "a": "2013/2014", "km": 99000, "p": 77900.0, "c": "automático", "seg": "intermediário", "t": "carro", "n": 4}, {"s": "vw-polo-track-2024", "m": "Volkswagen Polo Track 1.0", "ma": "Volkswagen", "a": "2023/2024", "km": 67000, "p": 71900.0, "c": "manual", "seg": "intermediário", "t": "carro", "n": 4}, {"s": "mercedes-c300-sport-2019", "m": "Mercedes-Benz C300 Sport 2.0 Turbo", "ma": "Mercedes-Benz", "a": "2018/2019", "km": 93000, "p": 134900.0, "c": "automático", "seg": "premium", "t": "carro", "n": 4}, {"s": "fiat-mobi-easy-2020", "m": "Fiat Mobi Evo Easy", "ma": "Fiat", "a": "2020", "km": 83000, "p": 42900.0, "c": "manual", "seg": "popular", "t": "carro", "n": 4}, {"s": "vw-golf-highline-2014-b", "m": "Volkswagen Golf Highline TSI", "ma": "Volkswagen", "a": "2013/2014", "km": 127000, "p": 77900.0, "c": "automático", "seg": "intermediário", "t": "carro", "n": 4}, {"s": "toyota-corolla-xei-2019", "m": "Toyota Corolla XEi", "ma": "Toyota", "a": "2019", "km": 79000, "p": 104900.0, "c": "automático", "seg": "intermediário", "t": "carro", "n": 4}, {"s": "vw-gol-mpi-2023", "m": "Volkswagen Gol MPI", "ma": "Volkswagen", "a": "2022/2023", "km": 36000, "p": 55900.0, "c": "manual", "seg": "popular", "t": "carro", "n": 4}, {"s": "fiat-argo-drive-2026", "m": "Fiat Argo Drive", "ma": "Fiat", "a": "2025/2026", "km": 64000, "p": 82900.0, "c": "", "seg": "intermediário", "t": "carro", "n": 4}, {"s": "vw-gol-msi-2019", "m": "Volkswagen Gol MSI", "ma": "Volkswagen", "a": "2018/2019", "km": 90000, "p": 54900.0, "c": "manual", "seg": "popular", "t": "carro", "n": 4}, {"s": "toyota-corolla-hybrid-2024", "m": "Toyota Corolla Altis Premium Hybrid", "ma": "Toyota", "a": "2024", "km": 20000, "p": 169900.0, "c": "automático", "seg": "premium", "t": "carro", "n": 4}, {"s": "moto-honda-cbr600rr-2012", "m": "Honda CBR 600RR", "ma": "Honda", "a": "2011/2012", "km": 85000, "p": 41900.0, "c": "", "seg": "moto", "t": "moto", "n": 4}, {"s": "toyota-hilux-srv-blindada-2009", "m": "Toyota Hilux SRV 4x4 CD Blindado", "ma": "Toyota", "a": "2009", "km": 234000, "p": 99900.0, "c": "automático", "seg": "picape", "t": "carro", "n": 4}, {"s": "hyundai-creta-sport-2018", "m": "Hyundai Creta Sport", "ma": "Hyundai", "a": "2018", "km": 99000, "p": 86900.0, "c": "automático", "seg": "intermediário", "t": "carro", "n": 4}, {"s": "moto-bmw-g310gs-2023", "m": "BMW G 310 GS", "ma": "BMW", "a": "2023", "km": 27000, "p": 34900.0, "c": "", "seg": "moto", "t": "moto", "n": 4}, {"s": "vw-polo-msi-2018", "m": "Volkswagen Polo MSI", "ma": "Volkswagen", "a": "2018", "km": 98000, "p": 59900.0, "c": "", "seg": "popular", "t": "carro", "n": 4}, {"s": "kia-cerato-ex-2011", "m": "Kia Cerato EX Sedan", "ma": "Kia", "a": "2010/2011", "km": 122000, "p": 37900.0, "c": "automático", "seg": "popular", "t": "carro", "n": 4}, {"s": "chevrolet-onix-joy-2020", "m": "Chevrolet Onix Joy", "ma": "Chevrolet", "a": "2019/2020", "km": 162000, "p": 43900.0, "c": "manual", "seg": "popular", "t": "carro", "n": 4}, {"s": "fiat-toro-endurance-4x4-2021", "m": "Fiat Toro Endurance 4x4 AT9", "ma": "Fiat", "a": "2021", "km": 111000, "p": 99900.0, "c": "automático", "seg": "picape", "t": "carro", "n": 4}, {"s": "chevrolet-tracker-premier-turbo-2022", "m": "Chevrolet Tracker Premier Turbo", "ma": "Chevrolet", "a": "2021/2022", "km": 96000, "p": 105900.0, "c": "automático", "seg": "intermediário", "t": "carro", "n": 4}, {"s": "audi-q3-35tfsi-2021", "m": "Audi Q3 35 TFSi Prestige Plus S", "ma": "Audi", "a": "2021", "km": 68000, "p": 169900.0, "c": "automático", "seg": "premium", "t": "carro", "n": 4}, {"s": "vw-nivus-highline-2021", "m": "Volkswagen Nivus TSI Highline Launch Edition", "ma": "Volkswagen", "a": "2020/2021", "km": 25000, "p": 109900.0, "c": "automático", "seg": "intermediário", "t": "carro", "n": 4}, {"s": "vw-golf-tsi-highline-2017", "m": "Volkswagen Golf TSI Highline", "ma": "Volkswagen", "a": "2016/2017", "km": 110000, "p": 89900.0, "c": "automático", "seg": "intermediário", "t": "carro", "n": 4}, {"s": "vw-golf-sportline-2008", "m": "Volkswagen Golf Sportline", "ma": "Volkswagen", "a": "2007/2008", "km": 140000, "p": 39900.0, "c": "", "seg": "popular", "t": "carro", "n": 4}, {"s": "vw-fox-prime-2011", "m": "Volkswagen Fox MI Prime", "ma": "Volkswagen", "a": "2010/2011", "km": 78000, "p": 33900.0, "c": "manual", "seg": "popular", "t": "carro", "n": 4}, {"s": "chevrolet-tracker-premier-2018", "m": "Chevrolet Tracker Premier", "ma": "Chevrolet", "a": "2017/2018", "km": 89000, "p": 79900.0, "c": "automático", "seg": "intermediário", "t": "carro", "n": 4}, {"s": "hyundai-hb20-premium-2017", "m": "Hyundai HB20 Premium", "ma": "Hyundai", "a": "2016/2017", "km": 111000, "p": 64900.0, "c": "automático", "seg": "popular", "t": "carro", "n": 4}, {"s": "chevrolet-onix-lt-2019", "m": "Chevrolet Onix LT", "ma": "Chevrolet", "a": "2019", "km": 81000, "p": 55900.0, "c": "", "seg": "popular", "t": "carro", "n": 4}, {"s": "ford-ecosport-s-2014", "m": "Ford EcoSport S", "ma": "Ford", "a": "2013/2014", "km": 89000, "p": 45900.0, "c": "", "seg": "popular", "t": "carro", "n": 4}, {"s": "bmw-m3-competition-2022", "m": "BMW M3 Competition 3.0 I6 TwinTurbo", "ma": "BMW", "a": "2022", "km": 32000, "p": 599900.0, "c": "automático", "seg": "premium", "t": "carro", "n": 4}, {"s": "bmw-x1-sdrive20i-2018", "m": "BMW X1 ActiveFlex sDrive20i", "ma": "BMW", "a": "2017/2018", "km": 79000, "p": 106900.0, "c": "automático", "seg": "premium", "t": "carro", "n": 4}, {"s": "chevrolet-celta-spirit-2015", "m": "Chevrolet Celta Spirit LT", "ma": "Chevrolet", "a": "2015", "km": 183000, "p": 32900.0, "c": "manual", "seg": "popular", "t": "carro", "n": 4}, {"s": "chevrolet-montana-premier-2023", "m": "Chevrolet Montana Premier", "ma": "Chevrolet", "a": "2023", "km": 37000, "p": 119900.0, "c": "automático", "seg": "picape", "t": "carro", "n": 4}, {"s": "nissan-kicks-sense-2024", "m": "Nissan Kicks Sense 1.6 Flexstart", "ma": "Nissan", "a": "2023/2024", "km": 72000, "p": 106900.0, "c": "", "seg": "intermediário", "t": "carro", "n": 4}, {"s": "bmw-320i-msport-2024", "m": "BMW 320i M Sport 2.0 Turbo", "ma": "BMW", "a": "2024", "km": 10000, "p": 309900.0, "c": "automático", "seg": "premium", "t": "carro", "n": 4}, {"s": "ford-mustang-gt-v8-2024", "m": "Ford Mustang GT Performance 5.0 V8", "ma": "Ford", "a": "2024", "km": 7000, "p": 519900.0, "c": "automático", "seg": "premium", "t": "carro", "n": 4}, {"s": "hyundai-creta-1.6-2021", "m": "Hyundai Creta 1.6 16v Flex", "ma": "Hyundai", "a": "2020/2021", "km": 65000, "p": 92900.0, "c": "automático", "seg": "intermediário", "t": "carro", "n": 4}, {"s": "hyundai-hb20-1.0-2013", "m": "Hyundai HB20 1.0 Flex 4p", "ma": "Hyundai", "a": "2013", "km": 171000, "p": 43900.0, "c": "manual", "seg": "popular", "t": "carro", "n": 4}, {"s": "toyota-corolla-2.0-2024", "m": "Toyota Corolla 2.0 VVT-iE Flex", "ma": "Toyota", "a": "2023/2024", "km": 14000, "p": 124900.0, "c": "automático", "seg": "premium", "t": "carro", "n": 4}, {"s": "jeep-compass-2019", "m": "Jeep Compass Flex", "ma": "Jeep", "a": "2018/2019", "km": 82000, "p": 84900.0, "c": "automático", "seg": "intermediário", "t": "carro", "n": 4}, {"s": "mercedes-gla200-vision-2015", "m": "Mercedes-Benz GLA 200 1.6 CGI Vision Turbo", "ma": "Mercedes-Benz", "a": "2015", "km": 98000, "p": 96900.0, "c": "automático", "seg": "premium", "t": "carro", "n": 4}, {"s": "fiat-fastback-turbo-2025", "m": "Fiat Fastback 1.0 Turbo 200 CVT", "ma": "Fiat", "a": "2025", "km": 10000, "p": 104900.0, "c": "automático", "seg": "intermediário", "t": "carro", "n": 4}];
+const FONE = '5511953287735';
+const brl = n => n.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
+const km  = n => n ? n.toLocaleString('pt-BR') + ' km' : 'km não informado';
+const zap = txt => 'https://wa.me/' + FONE + '?text=' + encodeURIComponent(txt);
+
+document.getElementById('zapTopo').href = zap('Olá! Vim pelo site da B1 Motors e queria saber sobre os veículos disponíveis.');
+document.getElementById('zapLoja').href = zap('Olá! Vim pelo site da B1 Motors e queria saber sobre os veículos disponíveis.');
+
+const SEGS = [
+  {k:'todos', r:'Todos'},
+  {k:'popular', r:'Populares'},
+  {k:'intermediário', r:'Intermediários'},
+  {k:'premium', r:'Premium'},
+  {k:'picape', r:'Picapes'},
+  {k:'moto', r:'Motos'}
+];
+let filtro='todos', termo='', ordem='rec';
+
+const segs = document.getElementById('segs');
+SEGS.forEach(s=>{
+  const n = s.k==='todos' ? DADOS.length : DADOS.filter(v=>v.seg===s.k).length;
+  const b = document.createElement('button');
+  b.className='seg'; b.type='button'; b.setAttribute('aria-pressed', s.k===filtro);
+  b.innerHTML = s.r + '<span>' + n + '</span>';
+  b.onclick = ()=>{ filtro=s.k; [...segs.children].forEach(c=>c.setAttribute('aria-pressed','false'));
+                    b.setAttribute('aria-pressed','true'); render(); };
+  segs.appendChild(b);
+});
+document.getElementById('busca').oninput = e => { termo = e.target.value.toLowerCase().trim(); render(); };
+document.getElementById('ordem').onchange = e => { ordem = e.target.value; render(); };
+
+const grade = document.getElementById('grade'), vazio = document.getElementById('vazio');
+
+function lista(){
+  let l = DADOS.map((v,i)=>({...v,i}));
+  if (filtro!=='todos') l = l.filter(v=>v.seg===filtro);
+  if (termo) l = l.filter(v=>(v.m+' '+v.a).toLowerCase().includes(termo));
+  if (ordem==='asc')  l.sort((a,b)=>a.p-b.p);
+  if (ordem==='desc') l.sort((a,b)=>b.p-a.p);
+  if (ordem==='km')   l.sort((a,b)=>(a.km||9e9)-(b.km||9e9));
+  return l;
+}
+
+function render(){
+  const l = lista();
+  document.getElementById('qtd').textContent = l.length;
+  vazio.hidden = l.length>0;
+  grade.innerHTML = '';
+  l.forEach(v=>{
+    const b = document.createElement('button');
+    b.className = 'card' + (v.p>=200000 ? ' big' : '');
+    b.type='button';
+    b.innerHTML =
+      '<div class="shot">' +
+        '<img src="fotos/'+v.s+'/thumb.webp" alt="'+v.m+'" loading="lazy">' +
+        (v.n>1 ? '<img class="alt" src="fotos/'+v.s+'/02.webp" alt="" loading="lazy">' : '') +
+        '<span class="tag">'+(v.t==='moto'?'Moto':v.seg)+'</span>' +
+        (v.n>1 ? '<span class="fotos">'+v.n+' fotos</span>' : '') +
+      '</div>' +
+      '<div class="info">' +
+        '<div class="nome">'+v.m+'</div>' +
+        '<div class="meta">'+(v.a||'ano a confirmar')+' · '+km(v.km)+(v.c?' · '+v.c:'')+'</div>' +
+        '<div class="preco">'+brl(v.p)+'</div>' +
+      '</div>';
+    b.onclick = ()=>abrir(v);
+    grade.appendChild(b);
+  });
+}
+
+const tela=document.getElementById('tela');
+function abrir(v){
+  document.getElementById('tTit').textContent = v.m;
+  document.getElementById('tVal').textContent = brl(v.p);
+  let g=''; for(let i=1;i<=v.n;i++) g += '<img src="fotos/'+v.s+'/'+String(i).padStart(2,'0')+'.webp" alt="'+v.m+' — foto '+i+'" loading="lazy">';
+  document.getElementById('tGal').innerHTML = g;
+  document.getElementById('tFicha').innerHTML =
+    '<div><dt>Ano</dt><dd>'+(v.a||'a confirmar')+'</dd></div>' +
+    '<div><dt>Quilometragem</dt><dd>'+km(v.km)+'</dd></div>' +
+    '<div><dt>Câmbio</dt><dd>'+(v.c||'a confirmar')+'</dd></div>' +
+    '<div><dt>Marca</dt><dd>'+v.ma+'</dd></div>';
+  document.getElementById('tZap').href = zap('Olá! Vi o ' + v.m + (v.a?' '+v.a:'') + ' por ' + brl(v.p) + ' no site da B1 Motors. Ainda está disponível?');
+  document.getElementById('tAviso').textContent = 'Preço e quilometragem conforme anunciado no Instagram da loja. Confirme a disponibilidade pelo WhatsApp antes de vir.';
+  tela.classList.add('on');
+  document.body.style.overflow='hidden';
+  document.getElementById('btnFechar').focus();
+}
+function fechar(){ tela.classList.remove('on'); document.body.style.overflow=''; }
+document.getElementById('btnFechar').onclick = fechar;
+tela.onclick = e => { if(e.target===tela) fechar(); };
+document.addEventListener('keydown', e => { if(e.key==='Escape' && tela.classList.contains('on')) fechar(); });
+
+render();
+</script>
+</body>
+</html>
